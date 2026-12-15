@@ -1,0 +1,11 @@
+# Règles locales et décisions retrouvables
+
+Les règles de contribution sont conservées dans [CONTRIBUTING.md](../CONTRIBUTING.md), sans remplacement : décrire le problème ou la proposition dans une issue avant les changements importants ; garder les changements ciblés ; expliquer l'impact Windows 10/11 ; préciser vérifications et reproduction. Ne publier ni données personnelles, règles pare-feu locales, journaux ni chemins privés. Les modifications du blocage ou du pare-feu doivent expliquer leurs limites sans promettre de protection absolue.
+
+Les [modèles de contribution](../.github/PULL_REQUEST_TEMPLATE.md) demandent les contrôles réalisés et l'absence de fichiers temporaires, secrets et données locales. Le [modèle de bug](../.github/ISSUE_TEMPLATE/bug_report.md) demande Windows, Python, version ou commit et interdit les captures ou journaux privés ; le [modèle de proposition](../.github/ISSUE_TEMPLATE/feature_request.md) distingue besoin et amélioration souhaitée.
+
+**Choix en vigueur observé**, pas nouvel arbitrage : PowerShell et Git restent accessibles pour préserver scripts, développement et gestion du pare-feu ; processus système et PID Sentinelle sont aussi protégés (`NEVER_BLOCK`, `is_protected` dans [le programme](../Surveillance%20processus.pyw)). Le thème sombre, les icônes et le bouton de don sont existants ; aucune charte supplémentaire n'a été trouvée. Licence : [GNU AGPL-3.0](../LICENSE), également annoncée dans le README.
+
+**Limites documentaires** : aucun historique d'arbitrage ou d'essai négatif n'a été trouvé dans les documents examinés ; ne pas en inventer. AppLocker/WDAC sont des alternatives mentionnées, pas une feuille de route adoptée. Une proposition doit rester identifiée comme telle jusqu'à décision explicite.
+
+Pour maintenir la mémoire : modifier la fiche qui porte le fait et vérifier ses liens et sa source ; conserver le socle commun à l'identique du kit. L’installation initiale du kit était exclusivement documentaire. La correction du démarrage et les contrôles du 15 décembre 2026 sont consignés dans [Fonctionnement et contrôles](technique.md). Le kit est une référence de maintenance et n'est pas nécessaire pour consulter cette mémoire.

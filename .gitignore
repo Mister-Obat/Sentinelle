@@ -33,3 +33,10 @@ Desktop.ini
 .env
 .env.*
 !.env.example
+
+# User state (normally stored outside the checkout in LocalAppData)
+blocked.json
+firewall_blocked.json
+process_history.json
+SurveillanceProcessus.vbs
+*.tmp

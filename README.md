@@ -32,6 +32,8 @@ Le lanceur utilise `pyw.exe` ou `pythonw.exe` pour démarrer l'application sans 
 
 ## Utilisation
 
+Pour restaurer le programme sur une machine vierge, consulter [RESTORATION.md](RESTORATION.md) : versions figées, configuration et sauvegarde séparée des données personnelles.
+
 Sélectionnez un programme puis cliquez sur **Bloquer ce programme** ou **Autoriser ce programme**. Pour gérer uniquement ses règles réseau, utilisez le bouton **Configurer le pare-feu** ou **Retirer le blocage réseau**.
 
 Fermer la fenêtre avec la croix réduit Sentinelle dans la zone de notification. Pour arrêter complètement la surveillance, choisissez **Quitter** dans le menu de l'icône.

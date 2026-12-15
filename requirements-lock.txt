@@ -1,0 +1,5 @@
+# Versions available and checked on Windows, CPython 3.11.8 (2026-12-15).
+psutil==7.1.3
+pystray==0.19.5
+Pillow==12.3.0
+six==1.17.0
